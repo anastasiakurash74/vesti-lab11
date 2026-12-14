@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "bradlc.vscode-tailwindcss",
+    "ritwickdey.liveserver",
+    "esbenp.prettier-vscode"
+  ]
+}

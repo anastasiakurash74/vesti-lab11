@@ -1,0 +1,4 @@
+{
+  "tailwindCSS.includeLanguages": { "html": "html" },
+  "editor.quickSuggestions": { "strings": "on" }
+}
